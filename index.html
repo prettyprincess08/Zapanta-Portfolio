@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zapanta-Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Butterfly+Kids&family=Orbitron&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- header section code -->
+
+
+    <header class="header">
+        <a href="#home" class="logo">Carl Vincent Zapanta</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="yasmin.jpeg" alt="Profile-Picture">
+        </div>
+
+        <div class="home-content">
+           <h1>Hey Dollz, I'm Carl Vincent Zapanta 💋</h1>
+            <p>Serving looks & slaying code</p>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>I'm a fierce front-end developer with a taste for style and pixel perfection. I mix glitter with GitHub.</p>
+        </div>
+        
+        <a href="Curriculum vitae_20250921_213658_0000.pdf" class="btn" id="download-cv">Download CV</a>
+
+
+         <div class="about-box"></div>
+
+            <div class="wrapper">
+                <div class="about-item">
+
+                    <h2>Hobbies</h2>
+                    <p>My hobbies are doing Makeup, Dancing, Drawing, Watching Shows, Eating, and Sewing.</p>
+                </div>
+                <div class="about-item">
+        
+                    <h2>Education</h2>
+                    <p>University of the Philippines Bachelor of Fine Arts major in Visual Communication
+                        - Graduated 2030 
+                    </p>
+                </div>
+                <div class="about-item">
+                    
+                    <h2>Skills</h2>
+                    <p>Skilled in Visual Design, Digital Art, and Traditional art. </p>
+                </div>
+            </div>
+
+        </div>
+        
+    </section>
+
+    <section id="contact" class="section">
+     <h2>Contact Me</h2>
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+
+             <input type="hidden" name="access_key" value="113b199f-d5df-49a0-a174-29160b8530d6" />
+            <input type="text" id="name" name="name"placeholder="Your Name" required />
+            <input type="email" id="email" name="email" placeholder="Your Email" required />
+            <textarea id="message" name="message" placeholder="Your Message 💌" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+     </section>
+
+  <footer>
+    <p>💅 Built by Yasmin | © 2025 All Gloss Included</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

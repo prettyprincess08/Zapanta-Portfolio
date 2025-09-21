@@ -1,0 +1,360 @@
+@import url('https://fonts.googleapis.com/css2?family=Butterfly+Kids&family=Orbitron:wght@400..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: apple-system, sans-serif;
+}
+
+:root {
+  --main-color: #da70d6;
+  --accent-color: #ff69b4;
+  --bg-color: #fff0f5;
+  --text-color: #3a003a;
+  --font-glam: 'Butterfly Kids', cursive;
+  --font-tech: 'Orbitron', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-tech);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 10rem 9% 2rem;
+}
+
+/*Header Section Code*/
+
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0; 
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 5%;
+    background: linear-gradient(135deg, var(--main-color), var(--accent-color));
+    backdrop-filter: blur(10px);
+    transition: all 0.5s ease;
+}
+
+.logo {
+    font-family: 'Butterfly Kids', cursive;
+    font-size: 3rem;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05)
+}
+
+.navbar a {
+    font-size: 1.9rem;
+    color: white;
+    margin-left: 4rem;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #fff0f5;
+}
+
+#menu-icon {
+    font-size: 3.6rem;
+    color: white;
+    cursor: pointer;
+    display: none;
+}
+
+
+
+/*Home Selection*/
+.home {
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 4rem 2rem;
+}
+
+.home-img img {
+    width: 25vw;
+    height: 25vw;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 0 15px #ff69b4;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    animation: floatImage 4s ease-in-out infinite;
+    transition: 0.4s ease;
+}
+
+.home-img img:hover {
+    box-shadow: 0 0 25px var(--main-color),
+                0 0 35px var(--main-color),
+                0 0 45px var(--main-color);
+}
+
+@keyframes floatImage {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-2.4rem);
+    }
+    100% {
+        transform: translate(0);
+    }
+}
+
+.home-content h1 {
+  font-family: 'Butterfly Kids', cursive;
+  font-size: 5rem;
+}
+
+.home-content p {
+  font-size: 3rem;
+}
+
+/*About Section*/
+
+.about-content h2 {
+    font-size: 4rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-family: 'Butterfly Kids', cursive;
+}
+
+.about-content p {
+    font-size: 1.8rem;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
+.btn {
+    display: block;
+    margin: 1.5rem auto 0;
+   width: max-content;  
+    padding: 1rem 2.8rem;
+    background: var(--accent-color);
+    border-radius: 4rem;
+    box-shadow: none;
+    font-size: 1.6rem;
+    color: white;
+    letter-spacing: 0.1rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+    text-align: center;
+    margin-bottom: 5rem;
+
+}
+
+.btn:hover {
+    box-shadow: 0 0 25px var(--main-color);
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+}
+
+.about-item {
+    min-height: 250px;
+    max-width: 450px;
+    background: white;
+    border: 0.3rem solid var(--accent-color);
+    border-radius: 2rem;
+    margin: 0 2rem;
+    padding: 20px 20px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    color: var(--accent-color);
+    transition: 0.3s ease;
+}
+
+.about-item:hover {
+    border-color: 0 0 25px var(--main-color);
+    transform: scale(1.02);
+}
+
+.about-item h2 {
+    font-size: 3rem;
+    font-family: 'Orbitron', sans-serif;
+    color: var(--text-color);
+}
+
+.about-item p {
+    font-size: 1.7rem;
+    text-align: center;
+    color: var(--main-color);
+}
+
+/*`Contact Section*/
+
+.section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 4rem;
+  margin-top: 7rem;
+  margin-bottom: 4rem;
+  font-family: 'Butterfly Kids', cursive;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: auto;
+}
+
+input, textarea {
+  padding: 1rem;
+  border: 2px solid var(--accent-color);
+  border-radius: 10px;
+  font-family: inherit;
+}
+
+button {
+  background-color: var(--main-color);
+  color: white;
+  padding: 1rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--accent-color);
+}
+
+/* FOOTER */
+footer {
+  background-color: #3a003a;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+
+/* Responsive Code */
+
+@media (max-width: 1200px) {
+    html {
+        font-size: 55%;
+    }
+}
+
+@media (max-width: 991px) {
+    .header {
+        padding: 2rem 3%
+    }
+    .section {
+        padding: 10rem 3%;
+    }
+    .about .wrapper {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .container .contact-form input {
+        width: 100%;
+    }
+    .footer {
+        padding: 2rem 3%;
+    }
+}
+
+@media (max-width: 991px) {
+    #menu-icon {
+        display: block;
+    }
+    .navbar {
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        width: 255px;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(135deg, var(--main-color), var(--accent-color));;
+        transition: all 0.5s ease;
+        backdrop-filter: blur(10px);
+    }
+
+    .navbar a {
+        display: block;
+        padding: 17px;
+        font-size: 22px;
+    }
+    .navbar.active {
+        right: 0;
+    }
+    .home {
+        flex-direction: column;
+    }
+    .home-content h1 {
+        font-size: 5rem;
+    }
+    .home-content {
+        order: 2;
+        margin-left: 1rem;
+    }
+    .home-img img {
+        width: 70vw;
+        height: 70vw;
+        margin-top: 4rem;
+    }
+    .about {
+        flex-direction: column-reverse;
+    }
+
+}
+
+@media (max-width: 450px) {
+    .home-img img {
+        width: 70vw;
+        height: 70vw;
+        margin-top: 8rem;
+    }
+}
+
+@media (max-width: 617px) {
+    html {
+        font-size: 50%;
+    }
+}
+
